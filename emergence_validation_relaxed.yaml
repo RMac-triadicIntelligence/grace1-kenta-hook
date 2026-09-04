@@ -1,0 +1,17 @@
+# Variante « cadran ouvert » : anomalie_high autorisée (valide), équilibre toujours ≥2 contributeurs.
+# Seul "valide" déclenche l’ancrage — "partiel" ne suffit pas (voir docstring kenta_validate).
+version: 1
+
+regles:
+  - id: equilibre_multichip
+    description: "En équilibre, exiger au moins deux contributeurs avant ancrage."
+    condition:
+      context: equilibre
+      contributors_min: 2
+    statut: valide
+
+  - id: anomalie_high_autorisee
+    description: "anomalie_high autorisée (comparatif vs emergence_validation.yaml dur)."
+    condition:
+      context: anomalie_high
+    statut: valide

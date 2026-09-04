@@ -1,0 +1,18 @@
+KENTA DISCOVERY SUMMARY — runner intégré examples/grace1_kenta_hook
+Config: 8 chips, 1200 events, seeds [42, 43, 44, 45, 46]
+
+BASELINE RESULTS:
+Seed 42: Grounded=651 | Coherence=12.0000 | Rejets=0
+Seed 43: Grounded=642 | Coherence=12.0000 | Rejets=0
+Seed 44: Grounded=655 | Coherence=12.0000 | Rejets=0
+Seed 45: Grounded=647 | Coherence=12.0000 | Rejets=0
+Seed 46: Grounded=672 | Coherence=12.0000 | Rejets=0
+
+CREATIVE V3 RESULTS:
+Seed 42: Grounded=634 | Coherence=12.0000 | Rejets=17
+Seed 43: Grounded=618 | Coherence=12.0000 | Rejets=24
+Seed 44: Grounded=643 | Coherence=12.0000 | Rejets=12
+Seed 45: Grounded=647 | Coherence=12.0000 | Rejets=0
+Seed 46: Grounded=671 | Coherence=12.0000 | Rejets=1
+
+Note: chiffres dépendent du stub numpy / seeds ; comparer surtout l’effet relatif baseline vs hook + YAML, pas des absolus « papier GRACE-1 ».

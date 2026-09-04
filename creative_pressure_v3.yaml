@@ -1,0 +1,28 @@
+# Règles « creative pressure v3 » — bac à sable hook (exemple satellite Rusty / GRACE1).
+# Même schéma que emergence_validation.yaml (lue par folded_consciousness_kenta_demo.py).
+version: 1
+
+regles:
+  - id: equilibre_multichip
+    statut: valide
+    description: En équilibre, exiger au moins DEUX contributeurs avant ancrage (consensus léger).
+    condition:
+      context: equilibre
+      contributors_min: 2
+  - id: anomalie_high_open
+    statut: valide
+    description: Anomalie high autorisée mais avec seuil plus haut (3 contributeurs) pour forcer qualité.
+    condition:
+      context: anomalie_high
+      contributors_min: 3
+  - id: anomalie_low_reflect
+    statut: valide
+    description: Anomalie low — seuil standard (2) pour encourager réflexion.
+    condition:
+      context: anomalie_low
+      contributors_min: 2
+  - id: drift_free
+    statut: partiel
+    description: Drift context libre (partiel par défaut).
+    condition:
+      context: drift

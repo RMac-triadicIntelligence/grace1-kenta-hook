@@ -1,0 +1,23 @@
+# Règles démo — validation externe avant ancrage d’un symbole (couche folded).
+# Pas de logique métier dans le simulateur : seulement des seuils lus ici.
+#
+# Important : dans folded_consciousness_kenta_demo.py, seul statut "valide" ancre.
+# "partiel" ou "invalide" → refus (compteur reset). Pour rouvrir les symboles en
+# anomalie_high, passer cette règle en "valide" (voir emergence_validation_relaxed.yaml).
+version: 1
+
+regles:
+  - id: equilibre_multichip
+    description: "En équilibre, exiger au moins deux contributeurs avant ancrage."
+    condition:
+      context: equilibre
+      contributors_min: 2
+    statut: valide
+
+  - id: anomalie_high_refus
+    description: "Refus systématique en anomalie_high (exemple dur pour la démo)."
+    condition:
+      context: anomalie_high
+    statut: invalide
+
+  # défaut implicite : partiel (voir code)
