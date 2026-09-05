@@ -38,3 +38,18 @@ jobs:
           assert "Rejets=17" in text
           print("OK recorded A/B numbers present")
           PY
+      - name: Genesis 2026 (20 cycles, vendored KENTA slice)
+        run: |
+          python genesis_2026_metabolique.py --cycles 20 --out /tmp/g20.jsonl
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          ex = Path("examples/results/genesis_2026_20_cycles.jsonl").read_text().splitlines()
+          got = Path("/tmp/g20.jsonl").read_text().splitlines()
+          assert len(ex) == len(got) == 20
+          for a, b in zip(ex, got):
+              ea, eb = json.loads(a), json.loads(b)
+              assert ea == eb, (ea, eb)
+          print("OK 20-cycle transcript bit-identical")
+          PY
+

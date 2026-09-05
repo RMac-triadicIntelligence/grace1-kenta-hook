@@ -15,3 +15,10 @@ Assembled 2026-09-04 from a multi-file upload of Jean's
 
 Original on-disk path (from `.pyc` co_filename):
 `/home/jean-guillaume/KENTA/examples/grace1_kenta_hook/`.
+
+## 2026-09-04 — Kabuto swarm adapter
+
+Added Jean's `kabuto_adapter_swarm_tqnm.py` source under `vendor/kenta-minimal/`
+(plus a defaults-equivalent `adaptation_swarm_tqnm.yaml` and a meridiens stub).
+`genesis_2026_metabolique.py` now defaults `KENTA_ROOT` to that slice; 20- and
+100-cycle transcripts reproduce bit-identical to `examples/results/`.

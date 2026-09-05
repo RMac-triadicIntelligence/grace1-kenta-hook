@@ -29,8 +29,11 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 _HOOK = Path(__file__).resolve().parent
-_KENTA_ROOT = _HOOK.parents[1]
-os.environ.setdefault("KENTA_ROOT", str(_KENTA_ROOT))
+_DEFAULT_KENTA = _HOOK / "vendor" / "kenta-minimal"
+# Prefer KENTA_ROOT env; else vendored minimal slice; else Jean's grandparent layout.
+_fallback = _DEFAULT_KENTA if _DEFAULT_KENTA.is_dir() else _HOOK.parents[1]
+_KENTA_ROOT = Path(os.environ.get("KENTA_ROOT", str(_fallback))).expanduser().resolve()
+os.environ["KENTA_ROOT"] = str(_KENTA_ROOT)
 sys.path.insert(0, str(_KENTA_ROOT))
 
 

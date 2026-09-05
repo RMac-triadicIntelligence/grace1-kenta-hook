@@ -1,0 +1,14 @@
+# Minimal ADN for Genesis 2026 swarm→méridien translation.
+# Thresholds mirror defaults in kabuto_adapter_swarm_tqnm._traduire.
+champs:
+  coherence: C
+  stress: S
+  killed: killed
+mapping_killed:
+  critique_si_C_lt: 0.20
+  blocage_si_killed: true
+mapping_stress:
+  blocage_si_S_gt: 0.50
+mapping_coherence:
+  equilibre_min: 0.55
+  tension_min: 0.30

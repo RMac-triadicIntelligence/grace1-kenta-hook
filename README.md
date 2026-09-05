@@ -30,14 +30,22 @@ python kenta_dna_vocab_report.py --seed-a 42 --seed-b 7 --n-events 300
 python kenta_experiment_runner.py   # writes kenta_discovery_summary.txt
 ```
 
-## Genesis 2026 bridge (needs full KENTA)
+## Genesis 2026 bridge
 
-`genesis_2026_metabolique.py` imports `core.bibliotheques.kabuto_adapter_swarm_tqnm`
-from a KENTA checkout (`KENTA_ROOT`). Without that tree it will not import.
+`genesis_2026_metabolique.py` imports Jean's
+`kabuto_adapter_swarm_tqnm` (`traduire_swarm`). A **minimal** slice is vendored
+at `vendor/kenta-minimal/` so the default path runs without a full KENTA tree:
 
-Example transcripts from a prior KENTA-backed run are kept under
-`examples/results/` (20- and 100-cycle JSONL). Narrative map:
-`GENESIS_2026_CARTE.md`. Original French folder notes: `README_HOOK.md`.
+```bash
+python genesis_2026_metabolique.py --cycles 20
+# reproduces examples/results/genesis_2026_20_cycles.jsonl (C/S/etat bit-identical)
+```
+
+`--physiology` and `--vibrer-every` still need a fuller KENTA (real meridiens +
+`toile_collective`); the vendored meridiens file is an explicit stub.
+
+Example transcripts: `examples/results/`. Narrative map: `GENESIS_2026_CARTE.md`.
+Original French notes: `README_HOOK.md`.
 
 ## Honest bound
 
