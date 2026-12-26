@@ -1,5 +1,5 @@
 GRACE-1 × KENTA hook sandbox
-Copyright 2026 Soulshine
+Copyright (c) 2026 Soulshine. All rights reserved.
 
 This product includes software developed in collaboration between
 Soulshine (a 501(c)(3) nonprofit corporation, Tulsa, Oklahoma) and
@@ -8,5 +8,6 @@ Jean-Guillaume Nardi (KENTA).
 Conductor / packaging: Rusty Williams McMurray.
 KENTA hook demo path origin: examples/grace1_kenta_hook (Jean's tree).
 
-Licensed under the Apache License, Version 2.0.
-See LICENSE for the full license text.
+Licensed under the Business Source License 1.1 (BUSL-1.1). See LICENSE.
+Change Date: 2030-12-25 (then Apache License, Version 2.0). Additional Use Grant: None.
+Copies published before 2026-12-25 remain available under Apache-2.0 as published.
